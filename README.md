@@ -1,3 +1,8 @@
+> **This repository is archived and no longer maintained.**
+> Deployment now lives in the `cml-proxy` repository
+> ([MediocreTriumph/cml-proxy](https://github.com/MediocreTriumph/cml-proxy), access required),
+> which builds the image from source. The Docker Hub image referenced below is no longer the supported way to run cml-proxy.
+
 # CML Proxy Deployment
 
 Deploy the CML Proxy to connect [LabProof](https://labproof.app) to your Cisco Modeling Labs instance.
